@@ -8,12 +8,10 @@ public class TwoSumOptimized {
         HashSet<Integer> set = new HashSet<>();
         for (int num : arr) {
             int complement = target - num;
-
             if (set.contains(complement)) {
                 System.out.println(complement + " + " + num + " = " + target);
                 break;
             }
-
             set.add(num);
         }
     }
